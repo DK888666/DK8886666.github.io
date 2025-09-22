@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wacom数位屏产品说明</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#003366',
+                        secondary: '#0066CC',
+                        accent: '#66B2FF',
+                        light: '#F0F7FF',
+                        dark: '#001A33'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .transition-height {
+                transition: max-height 0.3s ease-in-out;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 顶部导航栏 -->
+    <header class="bg-primary text-white shadow-md fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-tablet text-2xl"></i>
+                <h1 class="text-xl md:text-2xl font-bold">Wacom 数位屏</h1>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#products" class="hover:text-accent transition-colors">产品信息</a>
+                <a href="#drivers" class="hover:text-accent transition-colors">驱动下载</a>
+                <a href="#benefits" class="hover:text-accent transition-colors">福利领取</a>
+            </nav>
+            <button class="md:hidden text-xl" id="mobile-menu-button">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        <!-- 移动端菜单 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark px-4 py-2">
+            <a href="#products" class="block py-2 hover:text-accent transition-colors">产品信息</a>
+            <a href="#drivers" class="block py-2 hover:text-accent transition-colors">驱动下载</a>
+            <a href="#benefits" class="block py-2 hover:text-accent transition-colors">福利领取</a>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="container mx-auto px-4 pt-24 pb-16">
+        <!-- 搜索区域 -->
+        <section class="mb-12 bg-white rounded-xl shadow-lg p-6 max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold text-primary mb-4 text-center">搜索产品信息</h2>
+            <div class="relative">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    placeholder="输入型号、功能或问题关键词搜索..." 
+                    class="w-full px-5 py-3 rounded-lg border border-gray-300 focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition-all"
+                >
+                <button id="search-button" class="absolute right-3 top-1/2 transform -translate-y-1/2 bg-secondary text-white p-2 rounded-lg hover:bg-primary transition-colors">
+                    <i class="fa fa-search"></i>
+                </button>
+            </div>
+            <div class="mt-4 flex flex-wrap gap-2">
+                <span class="text-sm text-gray-500">热门搜索:</span>
+                <button class="search-tag text-sm bg-light text-primary px-3 py-1 rounded-full hover:bg-accent hover:text-white transition-colors">CTL-6100</button>
+                <button class="search-tag text-sm bg-light text-primary px-3 py-1 rounded-full hover:bg-accent hover:text-white transition-colors">驱动下载</button>
+                <button class="search-tag text-sm bg-light text-primary px-3 py-1 rounded-full hover:bg-accent hover:text-white transition-colors">感压笔</button>
+                <button class="search-tag text-sm bg-light text-primary px-3 py-1 rounded-full hover:bg-accent hover:text-white transition-colors">福利</button>
+            </div>
+        </section>
+
+        <!-- 产品信息区域 -->
+        <section id="products" class="mb-16">
+            <h2 class="text-3xl font-bold text-primary mb-8 text-center">产品信息</h2>
+            
+            <!-- CTL-4100 & CTL-4100WL -->
+            <div class="product-item bg-white rounded-xl shadow-md overflow-hidden mb-8 transform hover:shadow-xl transition-all duration-300">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-light p-4 flex items-center justify-center">
+                        <img src="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/9312a3acbe5a4294ac600b5f534ed58f.png~tplv-a9rns2rl98-24:720:720.png" 
+                             alt="CTL-4100和CTL-4100WL数位板" 
+                             class="max-h-64 object-contain">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-3">CTL-4100 / CTL-4100WL</h3>
+                        <div class="space-y-3 text-gray-700">
+                            <p>CTL-4100型号带有4个快捷键，笔上有2个按键。</p>
+                            <p>CTL-4100WL 无线数位板，是一款新品上市，支持压感笔倾斜角度，60度上支持安卓手机，微软系统可免驱动使用。</p>
+                            <p>手机搭载 Wacom Center软件一起使用，支持不同比例安卓屏幕黑屏下的映射各品牌的安卓设备，可绘出"圆圈"</p>
+                            <p>充电接口是 Micro USB 阶梯接口</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTL-6100 & CTL-6100WL -->
+            <div class="product-item bg-white rounded-xl shadow-md overflow-hidden mb-8 transform hover:shadow-xl transition-all duration-300">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-light p-4 flex items-center justify-center">
+                        <img src="https://p11-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/3589f52d240b4619bbb65a03ca6063a1.png~tplv-a9rns2rl98-24:720:720.png" 
+                             alt="CTL-6100和CTL-6100WL数位板" 
+                             class="max-h-64 object-contain">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-3">CTL-6100 / CTL-6100WL</h3>
+                        <div class="space-y-3 text-gray-700">
+                            <p>6100 数位板是新上市的产品，使用绘图笔支持压感，倾斜角度有60度，带有两个快捷键。</p>
+                            <p>CTL-6100是USB-A接口，CTL-6100WL是USB-C接口。</p>
+                            <p>支持无线蓝牙连接，续航长达10小时，支持多指触控，8个按键控制都是升级的最高配置，使创作更加得心应手！</p>
+                            <p>5080分辨率，都是升级的最高配置，无线蓝牙连接更稳定。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTL-472 & CTL-672 -->
+            <div class="product-item bg-white rounded-xl shadow-md overflow-hidden mb-8 transform hover:shadow-xl transition-all duration-300">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-light p-4 flex items-center justify-center">
+                        <img src="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/9796628969c84d2d801c81a0225d91e7.png~tplv-a9rns2rl98-24:720:720.png" 
+                             alt="CTL-472和CTL-672数位板" 
+                             class="max-h-64 object-contain">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-3">CTL-472 / CTL-672</h3>
+                        <div class="space-y-3 text-gray-700">
+                            <p>CTL-472尺寸：210×146mm</p>
+                            <p>CTL-672是入门级数位板，不支持笔触倾斜感应，但支持压感功能。</p>
+                            <p>PS下载链接：<a href="https://pan.baidu.com/s/1MwtoFQc0y15RAf1BUJYwtw" class="text-secondary hover:underline" target="_blank">https://pan.baidu.com/s/1MwtoFQc0y15RAf1BUJYwtw</a> 提取码：6789</p>
+                            <p>贴膜使用贴士：把膜放在板子上面，对准四个角，然后把侧面的胶条撕掉就可以了。左右不需要区分，按照个人喜欢来贴就好。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DTC-141 & DTH271 -->
+            <div class="product-item bg-white rounded-xl shadow-md overflow-hidden mb-8 transform hover:shadow-xl transition-all duration-300">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-light p-4 flex items-center justify-center">
+                        <img src="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/e058f355137044009ce9cb0e317319d4.png~tplv-a9rns2rl98-24:720:720.png" 
+                             alt="DTC-141和DTH271数位屏" 
+                             class="max-h-64 object-contain">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-3">DTC-141 / DTH271</h3>
+                        <div class="space-y-3 text-gray-700">
+                            <p>这两款是Wacom的专业级数位屏产品，适合专业设计师和数字艺术家使用。</p>
+                            <p>DTH271是高端型号，配备高分辨率屏幕和先进的压感技术，提供卓越的绘画体验。</p>
+                            <p>支持8192级压感，可触控，压感笔压力感应越高越好，8192级压感支持倾斜压感。</p>
+                            <p>数位板属性-应用程序最右侧 加号-选择软件书写添加，然后软件退出重新开启测试，是否正常。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 感压笔 -->
+            <div class="product-item bg-white rounded-xl shadow-md overflow-hidden mb-8 transform hover:shadow-xl transition-all duration-300">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-light p-4 flex items-center justify-center">
+                        <img src="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/9796628969c84d2d801c81a0225d91e7.png~tplv-a9rns2rl98-24:720:720.png" 
+                             alt="Wacom感压笔" 
+                             class="max-h-64 object-contain">
+                    </div>
+                    <div class="md:w-2/3 p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-3">Wacom 感压笔</h3>
+                        <div class="space-y-3 text-gray-700">
+                            <p>Wacom感压笔采用8192级压感技术，能够精准捕捉绘画时的力度变化，带来自然的绘画体验。</p>
+                            <p>压感笔上通常配有2个快捷键，可自定义功能，提高工作效率。</p>
+                            <p>使用压感笔时，在诊断模式下，距离设备表面10mm的范围内，会显示感应区、设备名称、设备类型和设备序列号后出现一个值。</p>
+                            <p>沿着设备表面移动压感笔，X数据和Y数据值应改变。使用笔尖按压表面时，如果使用最高压力按压表面，笔压力值应会从大约0%改变为100%。</p>
+                            <p>数位板属性-笔-"双击时笔尖间距"选择关闭，可以优化压感体验。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 通用设置与使用说明 -->
+            <div class="product-item bg-white rounded-xl shadow-md overflow-hidden mb-8 transform hover:shadow-xl transition-all duration-300">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-primary mb-3">通用设置与使用说明</h3>
+                    <div class="space-y-4 text-gray-700">
+                        <div>
+                            <h4 class="font-semibold text-secondary">基本使用方法：</h4>
+                            <p>新建或者打开Word-在上面任何位置选择审阅或者绘图-选择画笔或者墨迹书写-接下来可以书写或者标注</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold text-secondary">快捷键设置：</h4>
+                            <p>快速键设置 WIn10 电脑：屏幕左下角开始-wacom数位板-数位板属性-功能-快捷键设置</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold text-secondary">Mac系统设置：</h4>
+                            <p>请先确认MAC电脑系统版本，电脑桌面小苹果图标>关于本机>MACOS系统版本。</p>
+                            <p>如果是10.14的，请到「系统设置」，并选择「隐私与安全性」>「辅助功能」，这里勾选添加wacom的文件。</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold text-secondary">驱动与服务问题：</h4>
+                            <p>请使用键盘上的组合键进入任务管理器: Ctrl+Alt+Del启动任务管理器，在服务内，查看wacom的选项（描述wacom professional service）是否被禁止了，如果停用，请鼠标右键选择启用，或者停用后重新启动尝试。</p>
+                            <p>卸载后重启，关闭杀毒软件，打开数位板驱动安装:前往-应用程序-Wacom Tablet Folder-Wacom数位板工具-卸载Wacom数位板-双击卸载Wacom服务-应用程序-服务-服务文件Install Service-右键属性-常规里的【启动类型】选自动-然后启动，再装驱动后重启就好了。</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold text-secondary">压感与笔触设置：</h4>
+                            <p>调节压感的方式：先切换到画笔工具，再点击上面"工具属性栏"的画笔笔尖列表的"小三角形号"，再点击"新增画笔笔尖"按钮，弹出"新建画笔"对话框，再点击"确定"，又弹出"书法画笔选项"对话框，再调整下面的"直径"大小，然后将右侧改为"压力"，再将最右侧的"变量"改为最大。</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-semibold text-secondary">技术支持：</h4>
+                            <p>全国售后技术服务热线4008105480，早上9点到下午6点。谢谢</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 驱动下载区域 -->
+        <section id="drivers" class="mb-16 bg-gradient-to-r from-primary to-secondary text-white rounded-2xl shadow-lg overflow-hidden">
+            <div class="p-8 md:p-12">
+                <h2 class="text-3xl font-bold mb-6 text-center">驱动下载</h2>
+                <div class="max-w-3xl mx-auto">
+                    <p class="mb-6 text-center text-light/90">Wacom官方驱动下载，请根据您的操作系统选择对应的驱动版本</p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-colors">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-windows text-3xl mr-4"></i>
+                                <h3 class="text-xl font-bold">Windows 系统</h3>
+                            </div>
+                            <ul class="space-y-3 text-light/90">
+                                <li>
+                                    <a href="https://pan.baidu.com/s/1d3r3fxZ2Bt8Im6MR9ovvHg" class="hover:underline flex items-center">
+                                        <i class="fa fa-download mr-2"></i>
+                                        Win7驱动
+                                    </a>
+                                    <p class="text-sm mt-1 text-light/70">提取码：yqep</p>
+                                </li>
+                                <li>
+                                    <a href="https://pan.baidu.com/s/1l0pa8WEg0LcRBjJ34pU9YA" class="hover:underline flex items-center">
+                                        <i class="fa fa-download mr-2"></i>
+                                        Win10/Win11驱动
+                                    </a>
+                                    <p class="text-sm mt-1 text-light/70">提取码：nv5g</p>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-colors">
+                            <div class="flex items-center mb-4">
+                                <i class="fa fa-apple text-3xl mr-4"></i>
+                                <h3 class="text-xl font-bold">Mac 系统</h3>
+                            </div>
+                            <ul class="space-y-3 text-light/90">
+                                <li>
+                                    <a href="https://pan.baidu.com/s/1aXuFcC92phta-NWD27hc-Sw" class="hover:underline flex items-center">
+                                        <i class="fa fa-download mr-2"></i>
+                                        Mac 10.15-13/10.11-10.12系统
+                                    </a>
+                                    <p class="text-sm mt-1 text-light/70">提取码：3mvd</p>
+                                </li>
+                                <li>
+                                    <a href="https://pan.baidu.com/s/1H2_4QyxQlpHbLhvl7pLpB7Q" class="hover:underline flex items-center">
+                                        <i class="fa fa-download mr-2"></i>
+                                        Mac 10.13-10.14系统
+                                    </a>
+                                    <p class="text-sm mt-1 text-light/70">提取码：1j6o</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 text-center">
+                        <a href="https://www.wacom.com/zh-cn/support/product-support/drivers" 
+                           class="inline-flex items-center bg-white text-primary font-semibold px-6 py-3 rounded-lg hover:bg-light transition-colors"
+                           target="_blank">
+                            <i class="fa fa-external-link mr-2"></i>
+                            访问Wacom官方驱动下载页面
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 福利领取区域 -->
+        <section id="benefits" class="mb-16">
+            <h2 class="text-3xl font-bold text-primary mb-8 text-center">福利领取区</h2>
+            
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <img src="https://p26-flow-imagex-download-sign.byteimg.com/tos-cn-i-a9rns2rl98/e058f355137044009ce9cb0e317319d4.png~tplv-a9rns2rl98-24:720:720.png" 
+                                 alt="Wacom福利活动" 
+                                 class="rounded-lg shadow-md w-full h-auto">
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <h3 class="text-2xl font-bold text-primary">专属福利与资源</h3>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h4 class="font-semibold text-secondary mb-2">软件资源</h4>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li>
+                                        <a href="https://pan.baidu.com/s/1TsBxGwzmNzRLfr2tXrWo40" class="hover:underline flex items-center">
+                                            <i class="fa fa-file-archive-o mr-2 text-primary"></i>
+                                            Wacom系统连接软件
+                                        </a>
+                                        <p class="text-sm mt-1 text-gray-500">提取码：irmq irmqn</p>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.wacom.com/zh-cn/getting-started/wacom-intuos-pro-paper-edition" class="hover:underline flex items-center">
+                                            <i class="fa fa-external-link mr-2 text-primary"></i>
+                                            Wacom Intuos Pro Paper Edition 指南
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://pan.baidu.com/s/1YGHqFqGCzsvllbrjwOHJG" class="hover:underline flex items-center">
+                                            <i class="fa fa-file-archive-o mr-2 text-primary"></i>
+                                            PS、SAI、AI笔刷资源
+                                        </a>
+                                        <p class="text-sm mt-1 text-gray-500">提取码：1111</p>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h4 class="font-semibold text-secondary mb-2">清洁与维护工具</h4>
+                                <p class="text-gray-700">
+                                    数位板专业通用，压感笔、橡皮擦清洁相关的文件允许在后台运行。
+                                    包括【腾讯柠檬，Clean my mac，cleaner one pro】，请确保软件里与wacom相关的文件允许在后台运行。
+                                </p>
+                            </div>
+                            
+                            <div class="p-4 bg-light rounded-lg">
+                                <h4 class="font-semibold text-secondary mb-2">学习资源</h4>
+                                <p class="text-gray-700">
+                                    【画画】请点击画笔与【开始】菜单：CTL-472尺寸：210×146mm
+                                    这个是小亏的型号CTL-472尺寸：210×146mm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fa fa-tablet text-xl"></i>
+                        <span class="font-bold text-lg">Wacom 数位屏</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mt-2">专业数位板与绘图屏解决方案</p>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <p class="mb-2">客服热线：4008105480</p>
+                    <p class="text-gray-400 text-sm">工作时间：早上9点到下午6点</p>
+                    <div class="mt-4 flex justify-center md:justify-end space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa fa-weibo"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa fa-wechat"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa fa-qq"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-6 pt-6 text-center text-gray-500 text-sm">
+                <p>© 2023 Wacom 数位屏销售中心. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 搜索结果高亮提示 -->
+    <div id="search-result-notification" class="fixed top-20 right-4 bg-secondary text-white px-4 py-2 rounded-lg shadow-lg transform translate-x-full transition-transform duration-300 flex items-center">
+        <i class="fa fa-search mr-2"></i>
+        <span id="notification-text">找到 X 个相关结果</span>
+    </div>
+
+    <script>
+        // 移动端菜单切换
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 搜索功能实现
+        const searchInput = document.getElementById('search-input');
+        const searchButton = document.getElementById('search-button');
+        const searchTags = document.querySelectorAll('.search-tag');
+        const productItems = document.querySelectorAll('.product-item');
+        const notification = document.getElementById('search-result-notification');
+        const notificationText = document.getElementById('notification-text');
+
+        // 执行搜索的函数
+        function performSearch(query) {
+            query = query.toLowerCase().trim();
+            let count = 0;
+            
+            // 如果搜索为空，则显示所有项目
+            if (query === '') {
+                productItems.forEach(item => {
+                    item.classList.remove('hidden');
+                    item.classList.remove('bg-yellow-50');
+                });
+                return;
+            }
+            
+            // 否则过滤项目
+            productItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                if (text.includes(query)) {
+                    item.classList.remove('hidden');
+                    item.classList.add('bg-yellow-50');
+                    count++;
+                    
+                    // 滚动到第一个匹配项
+                    if (count === 1) {
+                        item.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                } else {
+                    item.classList.add('hidden');
+                    item.classList.remove('bg-yellow-50');
+                }
+            });
+            
+            // 显示搜索结果提示
+            notificationText.textContent = `找到 ${count} 个相关结果`;
+            notification.classList.remove('translate-x-full');
+            
+            // 3秒后隐藏提示
+            setTimeout(() => {
+                notification.classList.add('translate-x-full');
+            }, 3000);
+        }
+
+        // 搜索按钮点击事件
+        searchButton.addEventListener('click', () => {
+            performSearch(searchInput.value);
+        });
+
+        // 搜索框回车事件
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                performSearch(searchInput.value);
+            }
+        });
+
+        // 热门搜索标签点击事件
+        searchTags.forEach(tag => {
+            tag.addEventListener('click', () => {
+                searchInput.value = tag.textContent;
+                performSearch(tag.textContent);
+            });
+        });
+
+        // 滚动时改变导航栏样式
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-3');
+                header.classList.add('bg-dark');
+                header.classList.remove('bg-primary');
+            } else {
+                header.classList.add('py-3');
+                header.classList.remove('py-2');
+                header.classList.add('bg-primary');
+                header.classList.remove('bg-dark');
+            }
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                // 关闭移动菜单（如果打开）
+                document.getElementById('mobile-menu').classList.add('hidden');
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
